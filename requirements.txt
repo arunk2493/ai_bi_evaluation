@@ -1,0 +1,7 @@
+pytest
+allure-pytest
+google-generativeai
+llama-index
+langchain
+langchain-community
+python-dotenv
